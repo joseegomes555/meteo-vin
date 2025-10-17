@@ -1,0 +1,19 @@
+# VS/.NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+appsettings.json
+
+# KNIME
+knime.log
+
+# Power BI
+*.pbip
+*.pbit.temp
+
+# Sistema
+.DS_Store
+Thumbs.db
